@@ -1,0 +1,262 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Limelight&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap'); */
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* anchor tags (links) - 18px */
+/* logo - 100px (width) */
+
+:root
+{
+    --btn-color: #1610c8;
+    --font-color: #ffffff;
+    --heading-font: "Limelight", san-serif;
+    --paragraph-font: "Poppins", san-serif;
+}
+
+body {
+    background-image: url('./img/background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    font-family: var(--heading-font);
+}
+h1{
+    font-family: var(--heading-font);
+    font-size: 45px;
+}
+
+p{
+    font-family: var(--paragraph-font);
+    font-size: 20px;
+}
+
+a{
+    font-size: 14px;
+}
+
+.navbar{
+    padding: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .nav-container {
+    max-width: 1000px;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+}
+
+.logo a img{
+    width: 150px;
+}
+
+.navbar .nav-links ul{
+    list-style-type: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links ul li{
+    margin: 0 8px;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.nav-links li a.active {
+    border-bottom: 1px solid #ffffff;
+}
+
+.nav-links li .link:hover {
+    border-bottom: 1px solid #ffffff;
+}
+
+.btn{
+    padding: 8px 12px;
+    border-radius: 15px;
+    background: #1d4be4;
+}
+
+.toggle_btn {
+    display: none;
+    width: 25px;
+}
+
+@media (max-width: 768px) {
+    .navbar .nav-container {
+        width: 95%;
+    }
+
+    .logo a img{
+        width: 120px;
+    }
+    .nav-links {
+        display: none;
+    }
+    .toggle_btn {
+        display: flex;
+        cursor: pointer;
+    }
+}
+
+/* -------banner section------- */
+.banner{
+    padding: 40px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.banner h1{
+    margin-bottom: 80px;
+}
+
+.banner-item p {
+    font-family: var(--paragraph-font);
+    font-size: 18px; 
+    line-height: 1.6;
+    color: #e0e0e0;
+    margin-bottom: 15px; 
+}
+
+.banner-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    max-width: 1000px;
+    width: 80%;
+}
+
+.banner-item:first-child{
+    display: flex;
+    /* align-items: center; */
+    justify-content: flex-start;
+}
+
+.banner-item .card{
+    background-color: #ffffff;
+    padding: 55px 60px;
+    text-align: center;
+    border-top-right-radius: 50px; 
+    border-bottom-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+    transition: 1s;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    max-width: 320px;
+    
+}
+
+.banner-item .card:hover{
+    transform: scale(1.05);
+}
+
+.card > img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    object-position: center;
+    object-fit: cover;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card h4{
+    margin-bottom: 20px;
+}
+
+.socials a {
+    display: inline-block;
+    transition: 1s;
+}
+
+.socials a:hover{
+    transform: translateY(-7px);
+}
+
+.socials a img{
+    width: 45px;
+}
+
+.banner-item:last-child{
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    text-align: right;
+}
+
+.banner-item:last-child .banner-link .btn{
+    padding: 8px 12px;
+    border-radius: 15px;
+    background-color: #1f4baa;
+}
+
+.banner-item:last-child .banner-link{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.banner-item:last-child .banner-link a{
+    display: block;
+}
+
+.banner-link a.btn-alt{
+    padding: 8px 12px;
+    border-radius: 15px;
+    border: 1px solid #fff;
+}
+
+.footer{
+    background-color: #000;
+    text-align: center;
+    font-size: 12px;
+    padding: 10px 0;
+    color: #fff
+}
+
+@media (max-width: 768px) {
+    .banner{
+        height: fit-content;
+        padding-bottom: 50px;
+    }
+
+    .banner-item h1 {
+        font-size: 42px; 
+        margin-bottom: 40px; 
+    }
+
+    .banner-container{
+        width: 95%;
+        grid-template-columns: 1fr;
+        gap: 80px;
+    }
+
+    .banner-item:first-child{
+        justify-content: center;
+    }
+
+    .banner-item:last-child{
+        text-align: center;
+    }
+
+    .banner-item:last-child .banner-link{
+        justify-content: center;
+        margin-top: 40px;
+    }
+}
